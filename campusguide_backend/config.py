@@ -1,0 +1,1 @@
+SECRET_KEY = "ton_secret_key_pour_jwt"
